@@ -1,3 +1,7 @@
 # Quick Access
 
-- [Home](https://github.com/TheDevTec/Theapi-Documentation/wiki)
+- [Installation]()
+  - [Eclipse]()
+  - [IntelliJ]()
+  - [Maven]()
+  - [Gradle]()
