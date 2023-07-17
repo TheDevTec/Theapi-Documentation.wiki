@@ -9,6 +9,7 @@
 <br/>
 
 # Quick access
+(Use CTRL+F in your browser, and enter most important word, words in brackets should help you find your section)
 
 - Section [Installation]() (Learn how to install plugin into your project)
   - Detailed [Eclipse]() (Installation for basic project in Eclipse)
