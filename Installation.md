@@ -51,6 +51,7 @@ We're working on this section...
     <systemPath>${project.basedir}/libs/TheAPI.jar</systemPath>
 </dependency>
 ```
+- Feel free to use TheAPI :)
 
 ## Option 2 (Adding TheAPI into your local-repo)
 - Download TheAPI.jar
@@ -73,6 +74,7 @@ mvn install:install-file \
     <scope>provided</scope>
 </dependency>
 ```
+- Feel free to use TheAPI :)
 
 # Importing in Gradle project
 - Create "libs" folder in your project
@@ -82,4 +84,5 @@ mvn install:install-file \
 dependencies {
     compileOnly files('libs/TheAPI.jar')
 }
+- Feel free to use TheAPI :)
 ```
