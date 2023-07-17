@@ -9,8 +9,9 @@
 <br/>
 
 # Importing in basic Eclipse project
+We're working on this section...
 
-# Importing in basic IntelliJproject
+# Importing in basic IntelliJ project
 
 # Importing in Maven project
 
