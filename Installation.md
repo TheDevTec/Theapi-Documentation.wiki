@@ -84,5 +84,5 @@ mvn install:install-file \
 dependencies {
     compileOnly files('libs/TheAPI.jar')
 }
-- Feel free to use TheAPI :)
 ```
+- Feel free to use TheAPI :)
