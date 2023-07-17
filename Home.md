@@ -10,8 +10,8 @@
 
 # Quick access
 
-- [Installation]() (Learn how to install plugin into your project)
-  - [Eclipse]() (Installation for basic project in Eclipse)
-  - [IntelliJ]() (Installation for basic project in IntelliJ)
-  - [Maven]() (Installation for Maven based Project)
-  - [Gradle]() (Installation for Gradle based Project)
+- Section [Installation]() (Learn how to install plugin into your project)
+  - Detailed [Eclipse]() (Installation for basic project in Eclipse)
+  - Detailed [IntelliJ]() (Installation for basic project in IntelliJ)
+  - Detailed [Maven]() (Installation for Maven based Project)
+  - Detailed [Gradle]() (Installation for Gradle based Project)
