@@ -12,7 +12,7 @@
 (Use CTRL+F in your browser, and enter most important word, words in brackets should help you find your section)
 
 - Section [Installation](https://github.com/TheDevTec/Theapi-Documentation/wiki/Installation) (Learn how to install plugin into your project)
-  - Detailed [Eclipse]() (Installation for basic project in Eclipse)
-  - Detailed [IntelliJ]() (Installation for basic project in IntelliJ)
-  - Detailed [Maven]() (Installation for Maven based Project)
-  - Detailed [Gradle]() (Installation for Gradle based Project)
+  - Detailed [Eclipse](https://github.com/TheDevTec/Theapi-Documentation/wiki/Installation#importing-in-basic-eclipse-project) (Installation for basic project in Eclipse)
+  - Detailed [IntelliJ](https://github.com/TheDevTec/Theapi-Documentation/wiki/Installation#importing-in-basic-intellijproject) (Installation for basic project in IntelliJ)
+  - Detailed [Maven](https://github.com/TheDevTec/Theapi-Documentation/wiki/Installation#importing-in-maven-project) (Installation for Maven based Project)
+  - Detailed [Gradle](https://github.com/TheDevTec/Theapi-Documentation/wiki/Installation#importing-in-gradle-project) (Installation for Gradle based Project)
