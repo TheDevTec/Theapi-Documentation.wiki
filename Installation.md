@@ -39,4 +39,47 @@ We're working on this section...
 
 # Importing in Maven project
 
+## Option 1 (Using system dependency)
+- Create folder "libs" in your project
+- Then import from file
+```html
+<dependency>
+    <groupId>me.devtec.theapi</groupId>
+    <artifactId>TheAPI</artifactId>
+    <version>1.0</version>
+    <scope>system</scope>
+    <systemPath>${project.basedir}/libs/TheAPI.jar</systemPath>
+</dependency>
+```
+
+## Option 2 (Adding TheAPI into your local-repo)
+- Download TheAPI.jar
+- Use this command in folder, where TheAPI currently is
+```bash
+mvn install:install-file \
+   -Dfile=TheAPI.jar \
+   -DgroupId=me.devtec.theapi \
+   -DartifactId=TheAPI \
+   -Dversion=1.0 \
+   -Dpackaging=jar \
+   -DgeneratePom=true
+```
+- And add into your project
+```html
+<dependency>
+    <groupId>me.devtec.theapi</groupId>
+    <artifactId>TheAPI</artifactId>
+    <version>1.0</version>
+    <scope>provided</scope>
+</dependency>
+```
+
 # Importing in Gradle project
+- Create "libs" folder in your project
+- Put here downloaded TheAPI.jar
+- Add dependency and refer to file
+```gradle
+dependencies {
+    compileOnly files('libs/TheAPI.jar')
+}
+```
