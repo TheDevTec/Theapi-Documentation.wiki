@@ -9,7 +9,20 @@
 <br/>
 
 # Importing in basic Eclipse project
-We're working on this section...
+- Open "File" in left upper corner
+
+<img width="500px" src="https://github.com/TheDevTec/Theapi-Documentation/assets/73041364/5072c659-7146-42f7-9b9f-066fbd74d4e8"></img>
+
+- Click on Libraries
+
+<img width="500px" src="https://github.com/TheDevTec/Theapi-Documentation/assets/73041364/f162064c-cfb7-4970-8a95-849de7cf71e5"></img>
+
+- Add External JARs
+
+<img width="500px" src="https://github.com/TheDevTec/Theapi-Documentation/assets/73041364/24c3dc4a-b640-48fd-955a-cfd875e45948"></img>
+
+- Click "Apply" and enjoy TheAPI :)
+
 
 # Importing in basic IntelliJ project
 - Open "File" in left upper corner
